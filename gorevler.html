@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Görev Takip - Görevlerim</title>
     <link rel="stylesheet" href="style.css">
-
+    <script src="script.js" defer></script>
 </head>
 <body>
 
@@ -40,51 +40,17 @@
                     <th>İşlemler</th>
                 </tr>
             </thead>
-            <tbody>
-                <tr>
-                    <td>#101</td>
-                    <td><strong>Ağ Programlama Ödevi</strong></td>
-                    <td>Ders</td>
-                    <td><span class="oncelik-yuksek">Yüksek</span></td>
-                    <td>15 Kasım 2026</td>
-                    <td><em>Devam Ediyor</em></td>
-                    <td>
-                        <button type="button">Düzenle</button>
-                        <button type="button">Sil</button>
-                    </td>
-                </tr>
-                <tr>
-                    <td>#102</td>
-                    <td>Veri Yapıları Proje Raporu</td>
-                    <td>Ders</td>
-                    <td><span class="oncelik-orta">Orta</span></td>
-                    <td><span class="tarihi-gecmis">5 Kasım 2026</span></td>
-                    <td><span class="tarihi-gecmis">Tarihi Geçti</span></td>
-                    <td>
-                        <button type="button">Düzenle</button>
-                        <button type="button">Sil</button>
-                    </td>
-                </tr>
-                <tr>
-                    <td>#103</td>
-                    <td>Haftalık Egzersiz Planı</td>
-                    <td>Kişisel</td>
-                    <td><span class="oncelik-dusuk">Düşük</span></td>
-                    <td>10 Kasım 2026</td>
-                    <td><span class="tamamlanan-gorev">Tamamlandı</span></td>
-                    <td>
-                        <button type="button">Düzenle</button>
-                        <button type="button">Sil</button>
-                    </td>
-                </tr>
+/*-------------------------------------------------------------------------------------------------*/
+            <tbody id="gorev-tablo-govdesi">
+            
             </tbody>
             <tfoot>
                 <tr>
                     <td colspan="7">
-                        Toplam <span id="toplam-gorev">3</span> görev listelenmektedir 
-                        (<span id="tamamlanan-gorev">1</span> Tamamlandı, 
-                        <span id="devam-eden-gorev">1</span> Devam Ediyor, 
-                        <span id="geciken-gorev">1</span> Tarihi Geçti).
+                        Toplam <span id="toplam-gorev">0</span> görev listelenmektedir 
+                        (<span id="tamamlanan-gorev">0</span> Tamamlandı, 
+                        <span id="devam-eden-gorev">0</span> Devam Ediyor, 
+                        <span id="geciken-gorev">0</span> Tarihi Geçti).
                     </td>
                 </tr>
             </tfoot>
