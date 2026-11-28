@@ -50,3 +50,13 @@ BLM2537 dersi projem olan "Görev Takip Uygulaması" nın geliştirmelerini bura
 - Kaydet ve sıfırla butonları ayrıştırıldı; butonlara fare üzerine gelme ve tıklanma animasyonları verildi.
 - Tablo satırları ve ana sayfa kartları için etkileşimli vurgu efektleri oluşturuldu.
 - Harici bağlantılar ve mailto için ikonlar eklendi.
+
+## 6. HAFTA
+
+- Harici JavaScript dosyası oluşturuldu ve HTML sayfalarına defer özelliğiyle bağlandı.
+- Görevlerin tutulacağı temel JavaScript veri yapısı kuruldu.
+- gorevler.html dosyasındaki sabit satırlar temizlenerek, tablonun dinamik olarak oluşturulması sağlandı.
+- Koşullu yapılar kullanılarak görevlerin kategori isimleri düzenlendi; öncelik ve durum bilgilerine CSS sınıfları atanarak görsel renk vurguları korundu.
+- Tablo alt bilgisindeki toplam, tamamlanan, devam eden ve tarihi geçen görev sayaçları dinamik olarak hesaplanıp güncellendi.
+- ekleme.html sayfasındaki formun kaydedilmesi olayı addEventListener ile dinlendi ve preventDefault() kullanılarak sayfa yenilenmesi engellendi.
+- Form alanlarından okunan değerler yeni bir görev nesnesine dönüştürülerek ve görev dizisine eklendi.
