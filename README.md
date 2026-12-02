@@ -1,6 +1,9 @@
 # Gorev-Takip-Uygulamasi---Omer-Faruk-Akturk
 BLM2537 dersi projem olan "Görev Takip Uygulaması" nın geliştirmelerini buradan yapacağım
 
+##DRİVE LİNKİ
+https://drive.google.com/drive/folders/13S9wn1HAmAO9zJN25xSMXAAypzeyqmqe
+
 ##  1. HAFTA
 
 - Arayüz şablonu oluşturuldu.
@@ -11,7 +14,7 @@ BLM2537 dersi projem olan "Görev Takip Uygulaması" nın geliştirmelerini bura
 - Google Takvimler referans site olarak verildi.
 - Mail sistemi eklendi.
 - Copyright sembolü eklendi.
-
+##
 ## 2. HAFTA
 
 - Görevlerin listelendiği tablo yapısı oluşturuldu.
