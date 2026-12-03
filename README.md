@@ -62,4 +62,4 @@ https://drive.google.com/drive/folders/13S9wn1HAmAO9zJN25xSMXAAypzeyqmqe
 - Koşullu yapılar kullanılarak görevlerin kategori isimleri düzenlendi; öncelik ve durum bilgilerine CSS sınıfları atanarak görsel renk vurguları korundu.
 - Tablo alt bilgisindeki toplam, tamamlanan, devam eden ve tarihi geçen görev sayaçları dinamik olarak hesaplanıp güncellendi.
 - ekleme.html sayfasındaki formun kaydedilmesi olayı addEventListener ile dinlendi ve preventDefault() kullanılarak sayfa yenilenmesi engellendi.
-- Form alanlarından okunan değerler yeni bir görev nesnesine dönüştürülerek ve görev dizisine eklendi.
+- Form alanlarından okunan değerler yeni bir görev nesnesine dönüştürülerek görev dizisine eklendi.
