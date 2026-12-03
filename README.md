@@ -1,5 +1,4 @@
 # Gorev-Takip-Uygulamasi---Omer-Faruk-Akturk
-BLM2537 dersi projem olan "Görev Takip Uygulaması" nın geliştirmelerini buradan yapacağım
 
 ##DRİVE LİNKİ
 https://drive.google.com/drive/folders/13S9wn1HAmAO9zJN25xSMXAAypzeyqmqe
