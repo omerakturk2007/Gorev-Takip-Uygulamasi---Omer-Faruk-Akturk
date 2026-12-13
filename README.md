@@ -62,3 +62,15 @@ https://drive.google.com/drive/folders/13S9wn1HAmAO9zJN25xSMXAAypzeyqmqe
 - Tablo alt bilgisindeki toplam, tamamlanan, devam eden ve tarihi geçen görev sayaçları dinamik olarak hesaplanıp güncellendi.
 - ekleme.html sayfasındaki formun kaydedilmesi olayı addEventListener ile dinlendi ve preventDefault() kullanılarak sayfa yenilenmesi engellendi.
 - Form alanlarından okunan değerler yeni bir görev nesnesine dönüştürülerek görev dizisine eklendi.
+
+## 7. HAFTA
+
+7. HAFTA
+- Görev verilerinin sayfa yenilense veya tarayıcı kapatılıp açılsa bile kaybolmaması için localStorage yapısı entegre edildi.
+- Kayıtlı görevleri tarayıcı hafızasından okuma ve tarayıcı hafızasına kaydetme işlemleri yapıldı.
+- Tarayıcı hafızasının boş olduğu ilk açılış durumları için başlangıç kontrolü eklenerek olası hatalar önlendi.
+- Yeni eklenen görevlere mevcut en son görevin kimlik numarası üzerinden otomatik artan benzersiz ID atama mantığı kuruldu.
+- Veriler ID'ye göre silindiği için tıklanan yerin ID'sini bulmak amacıyla eventListener kullanıldı.
+- Tamamla / Geri Al butonu işlevsel hale getirilerek görevin durum bilgisinin çift yönlü güncellenmesi ve buton metninin duruma göre değişmesi sağlandı.
+- Sil butonu işlevsel hale getirilerek seçilen görevin görev dizisinden ve tarayıcı hafızasından kalıcı olarak çıkarılması sağlandı.
+- Tüm güncelleme ve silme işlemlerinin ardından sayfa yenilenmesine (F5) gerek kalmadan tablonun ve alt bilgi sayaçlarının anında yeniden çizilmesi sağlandı.
