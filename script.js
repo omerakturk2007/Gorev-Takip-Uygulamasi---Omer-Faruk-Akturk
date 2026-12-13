@@ -1,38 +1,23 @@
-let gorevler = [
-    {
-        id: 101,
-        baslik: "Türkçe test analizi",
-        aciklama: "En son çözülen test analiz edilecek.",
-        kategori: "ders",
-        oncelik: "yuksek",
-        tarih: "2026-11-15",
-        durum: "devam-ediyor"
-    },
-    {
-        id: 102,
-        baslik: "Matematik ödevi",
-        aciklama: "Sf 40-45 arası çözülecek.",
-        kategori: "ders",
-        oncelik: "orta",
-        tarih: "2026-11-05",
-        durum: "tarihi-gecti"
-    },
-    {
-        id: 103,
-        baslik: "Haftalık Egzersiz Planı",
-        aciklama: "Pazartesi, Çarşamba ve Cuma hafif idman yapılacak.",
-        kategori: "kisisel",
-        oncelik: "dusuk",
-        tarih: "2026-11-10",
-        durum: "tamamlandi"
-    }
-];
+/*değişiklik 1 */
 
+let gorevler = JSON.parse(localStorage.getItem("gorevListesi"));
+
+if (gorevler === null) {
+    gorevler = [];
+}
+
+function verileriKaydet() {
+    localStorage.setItem("gorevListesi", JSON.stringify(gorevler));
+}
 /*gorevler.html için js kodları*/
 
 const tabloGovdesi = document.querySelector("#gorev-tablo-govdesi");
 
-if (tabloGovdesi !== null) {
+function tabloyuCiz() {
+    if (tabloGovdesi === null) {    /* değiştirildi */
+        return;
+    }
+    tabloGovdesi.innerHTML = "";
     let tamamlanan = 0;
     let devamEden = 0;
     let geciken = 0;
@@ -56,10 +41,12 @@ if (tabloGovdesi !== null) {
 
         let durumYazisi = "<em>Devam Ediyor</em>";
         let tarihYazisi = gorev.tarih;
+        let durumButonMetni = "Tamamla"; /* buton metni eklendi */
 
         if (gorev.durum === "tamamlandi") {
             tamamlanan = tamamlanan + 1;
             durumYazisi = "<span class='tamamlanan-gorev'>Tamamlandı</span>";
+            durumButonMetni = "Geri Al"; /*  */
         } else if (gorev.durum === "tarihi-gecti") {
             geciken = geciken + 1;
             durumYazisi = "<span class='tarihi-gecmis'>Tarihi Geçti</span>";
@@ -76,7 +63,7 @@ if (tabloGovdesi !== null) {
                 "<td>" + oncelikYazisi + "</td>" +
                 "<td>" + tarihYazisi + "</td>" +
                 "<td>" + durumYazisi + "</td>" +
-                "<td><button type='button'>Düzenle</button> <button type='button'>Sil</button></td>" +
+                "<td><button type='button' class='durum-btn' data-id='" + gorev.id + "'>" + durumButonMetni + "</button> <button type='button' class='sil-btn' data-id='" + gorev.id + "'>Sil</button></td>" +
             "</tr>";
     }
 
@@ -84,6 +71,44 @@ if (tabloGovdesi !== null) {
     document.querySelector("#tamamlanan-gorev").textContent = tamamlanan;
     document.querySelector("#devam-eden-gorev").textContent = devamEden;
     document.querySelector("#geciken-gorev").textContent = geciken;
+}
+
+  tabloyuCiz();
+
+/*Eklendi*/
+
+if (tabloGovdesi !== null) {
+    tabloGovdesi.addEventListener("click", function (olay) {
+        const tiklanan = olay.target;
+        const gorevId = Number(tiklanan.getAttribute("data-id"));
+
+        if (tiklanan.classList.contains("durum-btn")) {
+            for (let i = 0; i < gorevler.length; i = i + 1) {
+                if (gorevler[i].id === gorevId) {
+                    if (gorevler[i].durum === "tamamlandi") {
+                        gorevler[i].durum = "devam-ediyor";
+                    } else {
+                        gorevler[i].durum = "tamamlandi";
+                    }
+                    break;
+                }
+            }
+            verileriKaydet();
+            tabloyuCiz();
+        }
+
+        if (tiklanan.classList.contains("sil-btn")) {
+            const yeniListe = [];
+            for (let i = 0; i < gorevler.length; i = i + 1) {
+                if (gorevler[i].id !== gorevId) {
+                    yeniListe.push(gorevler[i]);
+                }
+            }
+            gorevler = yeniListe;
+            verileriKaydet();
+            tabloyuCiz();
+        }
+    });
 }
 
 /*ekleme.html için js kodları*/
@@ -100,8 +125,15 @@ if (gorevFormu !== null) {
         const tarih = document.querySelector("#teslim-tarihi").value;
         const aciklama = document.querySelector("#gorev-aciklama").value;
 
+        /* Değişiklik 2 */
+
+        let yeniId = 101;
+        if (gorevler.length > 0) {
+            yeniId = gorevler[gorevler.length - 1].id + 1;
+        }
+
         const yeniGorev = {
-             id: 100+ gorevler.length + 1,
+            id: yeniId,
             baslik: baslik,
             aciklama: aciklama,
             kategori: kategori,
@@ -111,11 +143,11 @@ if (gorevFormu !== null) {
         };
 
         gorevler.push(yeniGorev);
+        verileriKaydet();
 
         console.log("Yeni görev eklendi:", yeniGorev);
         console.log("Güncel görev listesi:", gorevler);
 
-        alert("Görev eklendi!");
         gorevFormu.reset();
     });
 }

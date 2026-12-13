@@ -92,7 +92,7 @@ footer {
   font-size: 15px;
 }
 
-/*ANASAYFA KART KODLARI*/
+/*index.html ızgara yapısı kodları*/
 
 .kart-izgara {
   display: grid;
@@ -107,7 +107,7 @@ footer {
   border: 1px solid var(--kenar);
 }
 
-/*ANASAYFA YENİ KART KODLARI*/
+
 
 .kart {
   transition: border-color 0.2s, transform 0.2s;
@@ -120,7 +120,7 @@ footer {
 
 
 
-/* gorevler.html TABLO KODLARI*/
+/* gorevler.html tablo kodları*/
 
 table {
   width: 100%;
@@ -168,8 +168,6 @@ tfoot td {
   font-weight: bold;
 }
 
-/*TABLOYA YENİ EKLENENLER*/
-
 tbody tr {
   transition: background-color 0.2s;
 }
@@ -178,7 +176,7 @@ tbody tr:hover {
   background-color: #E2E8F0;
 }
 
-/* ekleme.html ÜZERİNDE BUTON VE LABEL KODLARI */
+/* ekleme.html form kodları*/
 
 label {
   display: block; 
@@ -193,7 +191,7 @@ input, select, textarea {
   border: 1px solid var(--kenar);
   border-radius: 6px; 
   font: inherit;
-  transition: border-color 0.5s;
+  transition: border-color 0.2s;
 }
 
 input:user-invalid, select:user-invalid, textarea:user-invalid {
@@ -209,7 +207,7 @@ textarea {
   resize: vertical;
 }
 
-/* DÜĞMELERİN KODLARI */
+/*button kodları*/
 
 button {
   padding: 10px 20px;
@@ -220,7 +218,7 @@ button {
   font: inherit;
   font-weight: bold;
   cursor: pointer;
-  transition: background-color 0.5s, color 0.5s;
+  transition: background-color 0.2s, color 0.2s;
 }
 
 button:hover {
@@ -245,10 +243,10 @@ td button {
 }
 
 button:active {
-  transform: scale(0.97);
+  transform: translateY(2px);
 }
 
-/*MAIL VE REFERANS KODLARI*/
+/*mail ve referans kodları*/
 
 a[target="_blank"]::after {
   content: " \2197";
