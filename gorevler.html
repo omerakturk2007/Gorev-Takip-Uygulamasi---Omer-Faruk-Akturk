@@ -26,6 +26,27 @@
     <section id="gorev-listesi">
         <h2>Mevcut Görevler</h2>
         <p>Aşağıdaki tabloda kayıtlı olan tüm görevlerinizi inceleyebilirsiniz.</p>
+    <div class="filtre-alani">
+        <input type="text" id="arama-kutusu" placeholder="Görev ara...">
+            <select id="oncelik-filtre">
+                <option value="hepsi">Öncelik</option>
+                <option value="yuksek">Yüksek</option>
+                <option value="orta">Orta</option>
+                <option value="dusuk">Düşük</option>
+            </select>
+            <select id="durum-filtre">
+                <option value="hepsi">Tüm Durumlar</option>
+                <option value="devam-ediyor">Devam Ediyor</option>
+                <option value="tamamlandi">Tamamlandı</option>
+                <option value="tarihi-gecti">Tarihi Geçti</option>
+            </select>
+
+            <select id="tarih-siralama">
+                <option value="varsayilan">Tarihe Göre</option>
+                <option value="yakin">Tarih: Önce En Yakın</option>
+                <option value="uzak">Tarih: Önce En Uzak</option>
+            </select>
+    </div>
 
         <table>
             <caption>Haftalık Görev Takip Tablosu</caption>

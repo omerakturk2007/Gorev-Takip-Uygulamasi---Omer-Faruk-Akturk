@@ -121,7 +121,19 @@ footer {
 
 
 /* gorevler.html tablo kodları*/
+.filtre-alani {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+}
 
+.filtre-alani input {
+  flex: 2;
+}
+
+.filtre-alani select {
+  flex: 1;
+}
 table {
   width: 100%;
   border-collapse: collapse;
