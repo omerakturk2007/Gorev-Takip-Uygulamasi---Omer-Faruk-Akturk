@@ -74,3 +74,11 @@ https://drive.google.com/drive/folders/13S9wn1HAmAO9zJN25xSMXAAypzeyqmqe
 - Tamamla / Geri Al butonu işlevsel hale getirilerek görevin durum bilgisinin çift yönlü güncellenmesi ve buton metninin duruma göre değişmesi sağlandı.
 - Sil butonu işlevsel hale getirilerek seçilen görevin görev dizisinden ve tarayıcı hafızasından kalıcı olarak çıkarılması sağlandı.
 - Tüm güncelleme ve silme işlemlerinin ardından sayfa yenilenmesine (F5) gerek kalmadan tablonun ve alt bilgi sayaçlarının anında yeniden çizilmesi sağlandı.
+
+## 8. HAFTA
+
+- gorevler.html sayfasına arama kutusu ve öncelik filtresi alanları eklendi.
+- Filtre alanı Flexbox kullanılarak düzenlendi; arama kutusu ve seçim menüsünün satır içi genişlik oranları ayarlandı.
+- JavaScript tarafında input ve change olayları dinlenerek tablonun butona gerek kalmadan canlı (anlık) olarak filtrelenmesi sağlandı.
+- Görev başlıkları küçük harfe çevrilip metin içerme kontrolü yapılarak büyük/küçük harf duyarsız arama mantığı kuruldu.
+- Koşullu yapılar ve döngü içinde continue kullanılarak, arama veya öncelik şartını sağlamayan görevlerin tabloya çizilmeden atlanması sağlandı.
