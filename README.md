@@ -82,3 +82,11 @@ https://drive.google.com/drive/folders/13S9wn1HAmAO9zJN25xSMXAAypzeyqmqe
 - JavaScript tarafında input ve change olayları dinlenerek tablonun butona gerek kalmadan canlı (anlık) olarak filtrelenmesi sağlandı.
 - Görev başlıkları küçük harfe çevrilip metin içerme kontrolü yapılarak büyük/küçük harf duyarsız arama mantığı kuruldu.
 - Koşullu yapılar ve döngü içinde continue kullanılarak, arama veya öncelik şartını sağlamayan görevlerin tabloya çizilmeden atlanması sağlandı.
+
+## 9. HAFTA
+
+- gorevler.html sayfasına durum filtresi (Devam Ediyor, Tamamlandı, Tarihi Geçti) ve tarihe göre sıralama (Varsayılan, Önce En Yakın, Önce En Uzak) menüleri eklendi.
+- Orijinal görev dizisinin sırasını bozmamak için slice() ile kopyası oluşturularak sort() ve localeCompare() metotlarıyla teslim tarihine göre artan ve azalan sıralama yapıldı.
+- Teslim tarihi boş bırakılan görevlerin sıralama sırasında en sonda kalması için varsayılan sınır tarih kontrolleri eklendi.
+- Bugünün tarihi dinamik olarak alınıp görevlerin teslim tarihleriyle karşılaştırıldı; tamamlanmamış ve süresi geçmiş görevlerin otomatik olarak "Tarihi Geçti" durumuna geçip kırmızı renk ile vurgulanması ve geciken sayacına dahil edilmesi sağlandı.
+- Arama, öncelik filtresi, durum filtresi ve tarih sıralaması özelliklerinin tümü tabloyuCiz() fonksiyonu içinde birleştirilerek birbiriyle uyumlu ve anlık çalışması sağlandı.
